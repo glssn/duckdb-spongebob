@@ -1,10 +1,19 @@
 # duckdb-spongebob
 
+![spongebob](spongebob.png)
+
 A DuckDB extension that transforms text into SpongeBob mocking case.
 
 ```sql
-SELECT spongebob_case('hello world');
--- hElLo WoRlD (randomised each call)
+SELECT spongebob_case('stop that right now');
+```
+```
+┌─────────────────────┐
+│       result        │
+│       varchar       │
+├─────────────────────┤
+│ stOp tHAT RIGHT nOW │
+└─────────────────────┘
 ```
 
 ## Building
